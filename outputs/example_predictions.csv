@@ -1,0 +1,5 @@
+Name,SMILES,Solubility (log mol/L),Solubility assessment,hERG blocking probability,hERG risk assessment,Hepatocyte clearance (uL/min/1e6 cells),Clearance assessment
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,-2.32,Moderate,0.027,Low risk,19.3,Low clearance (long half-life)
+Aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,-1.67,Good (highly soluble),0.053,Low risk,54.4,Moderate clearance
+Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,-3.11,Moderate,0.079,Low risk,35.5,Moderate clearance
+Diphenhydramine,CN(C)CCOC(C1=CC=CC=C1)C1=CC=CC=C1,-3.68,Moderate,0.731,High risk — likely hERG liability,119.5,High clearance (short half-life — may need frequent dosing)
