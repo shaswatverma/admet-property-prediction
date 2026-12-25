@@ -14,12 +14,13 @@ validation), sourced from BindingDB, ChEMBL, and NCATS's own flux assay.
 Label: 1 = blocks the channel at <10uM (a "blocker"), 0 = does not.
 """
 
-import sys
 import os
+import sys
+
 import joblib
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import roc_auc_score, classification_report
+from sklearn.metrics import classification_report, roc_auc_score
 
 sys.path.append("src")
 from featurize import featurize_dataframe

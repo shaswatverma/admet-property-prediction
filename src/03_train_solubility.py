@@ -15,16 +15,16 @@ it tests the model on structurally novel compounds rather than close analogs
 of molecules it already saw in training.
 """
 
-import sys
 import os
+import sys
+
 import joblib
-import pandas as pd
 import numpy as np
-from sklearn.ensemble import RandomForestRegressor
-from sklearn.metrics import mean_absolute_error, r2_score
-from sklearn.model_selection import train_test_split
+import pandas as pd
 from rdkit import Chem
 from rdkit.Chem.Scaffolds import MurckoScaffold
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.metrics import mean_absolute_error, r2_score
 
 sys.path.append("src")
 from featurize import featurize_dataframe

@@ -17,8 +17,7 @@ Neither of these requires 3D structure — both are computed directly from the
 import numpy as np
 import pandas as pd
 from rdkit import Chem, RDLogger
-from rdkit.Chem import Descriptors
-from rdkit.Chem import rdFingerprintGenerator
+from rdkit.Chem import Descriptors, rdFingerprintGenerator
 
 # Public datasets always contain a small number of malformed/unusual SMILES
 # (salts, mixtures, rare valence states). RDKit logs a warning for each one,

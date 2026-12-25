@@ -13,15 +13,16 @@ Dataset: Hepatocyte clearance, AstraZeneca (1,213 compounds), measured in
 uL/min per 10^6 cells. Same scaffold-split methodology as the solubility model.
 """
 
-import sys
 import os
+import sys
+
 import joblib
-import pandas as pd
 import numpy as np
-from sklearn.ensemble import RandomForestRegressor
-from sklearn.metrics import mean_absolute_error, r2_score
+import pandas as pd
 from rdkit import Chem
 from rdkit.Chem.Scaffolds import MurckoScaffold
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.metrics import mean_absolute_error, r2_score
 
 sys.path.append("src")
 from featurize import featurize_dataframe

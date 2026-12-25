@@ -11,7 +11,7 @@ synthesizing and testing in the lab.
 """
 
 import sys
-import os
+
 import joblib
 import pandas as pd
 

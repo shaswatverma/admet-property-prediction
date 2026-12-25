@@ -13,9 +13,11 @@ on their own — showing "bit 142 matters" tells a reviewer nothing useful.
 """
 
 import os
+
 import joblib
-import pandas as pd
 import matplotlib
+import pandas as pd
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
